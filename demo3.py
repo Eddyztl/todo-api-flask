@@ -1,0 +1,11 @@
+breakfast=["豆浆","油条","茶叶蛋"]
+breakfast.append("包子")
+breakfast.insert(1,"豆腐脑")
+breakfast.remove("茶叶蛋")
+print(breakfast)
+print(breakfast[0])
+price=[1,2,3,4]
+max_price=max(price)
+min_price=min(price)
+sorted_price=sorted(price)
+print(min_price,min_price,sorted_price)
