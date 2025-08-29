@@ -6,4 +6,3 @@ with open("tasks.txt","w",encoding="utf-8") as f:
         f.write(f"-{task}\n")
 
 print("今日待办清单已生成")
-
